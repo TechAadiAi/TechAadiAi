@@ -1,5 +1,5 @@
 # 💫 About Me:
- 👋 About Me<br><br>🔭 I’m currently building AI, Data Engineering, and Data Analytics projects.<br><br>🤝 I’m looking to collaborate on AI, GenAI, Data Engineering, and Open Source projects.<br><br>🛠️ I’m looking for opportunities in Technical Support, Operations, KYC/AML, and AI/Data Engineering.<br><br>🌱 I’m currently learning Generative AI, Data Engineering, Cloud, Python, SQL, and MLOps.<br><br>💬 Ask me about Python, SQL, AI, Data Analytics, KYC/AML Operations, and Technical Support.<br><br>⚡ Fun fact: I enjoy solving real-world problems with AI while continuously improving my technical and operational skills.
+🔭 I’m currently building AI, Data Engineering, and Data Analytics projects.<br><br>🤝 I’m looking to collaborate on AI, GenAI, Data Engineering, and Open Source projects.<br><br>🌟I’m looking for opportunities in Technical Support, Operations, KYC/AML, and AI/Data Engineering.<br><br>🌱 I’m currently learning Generative AI, Data Engineering, Cloud, Python, SQL, and MLOps.<br><br>💬 Ask me about Python, SQL, AI, Data Analytics, KYC/AML Operations, and Technical Support.<br><br>⚡ Fun fact: I enjoy solving real-world problems with AI while continuously improving my technical and operational skills.
 
 
 ## 🌐 Socials:
